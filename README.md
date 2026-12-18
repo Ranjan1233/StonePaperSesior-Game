@@ -38,7 +38,7 @@ Follow these steps to run the project on your computer:
 1. Clone the repository
 
 bash
-git clone https://github.com//StonePaperSesior-Game.git
+git clone https://github.com/Ranjan1233/StonePaperSesior-Game.git
 
 
 2. Navigate to the project folder
